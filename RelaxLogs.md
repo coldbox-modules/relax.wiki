@@ -1,0 +1,1 @@
+The RelaxLogs section of the module is a nice log viewer that can tap to any table that was used or has the columns the [LogBox Database Appender](http://wiki.coldbox.org/wiki/LogBox.cfm) talks to. This is a great way to monitor your service log entries and report on them. So let's configure it:
