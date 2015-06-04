@@ -1,1 +1,1 @@
-Welcome to the coldbox-relax wiki!
+Welcome to the Coldbox Relax wiki!
