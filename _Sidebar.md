@@ -33,7 +33,7 @@
         * [Screenshots](https://github.com/ColdBox/coldbox-relax/wiki/Screenshots)
         * [RelaxLogs](https://github.com/ColdBox/coldbox-relax/wiki/RelaxLogs)
             * [LogBox Service Configuration](https://github.com/ColdBox/coldbox-relax/wiki/LogBox-Service-Configuration)
-                * [1.LogBox-Setup](https://github.com/ColdBox/coldbox-relax/wiki/)
+                * [1.LogBox Setup](https://github.com/ColdBox/coldbox-relax/wiki/)
                 * [2.Custom LogBox Category](https://github.com/ColdBox/coldbox-relax/wiki/2.Custom-LogBox-Category)
                 * [3.Logger Injection](https://github.com/ColdBox/coldbox-relax/wiki/3.Logger-Injection)
                 * [4.Go Relax!](https://github.com/ColdBox/coldbox-relax/wiki/4.Go-Relax!)
