@@ -1,3 +1,4 @@
+* [Home](https://https://github.com/ColdBox/coldbox-relax/wiki/)
 * [Requirements](https://github.com/ColdBox/coldbox-relax/wiki/Requirements)
 * [Installation](https://github.com/ColdBox/coldbox-relax/wiki/Installation)
 * [Capabilities](https://github.com/ColdBox/coldbox-relax/wiki/Capabilities)
