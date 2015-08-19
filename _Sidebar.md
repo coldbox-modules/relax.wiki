@@ -27,4 +27,4 @@
     * [setHeaders()](https://github.com/ColdBox/coldbox-relax/wiki/setHeaders())
     * [header()](https://github.com/ColdBox/coldbox-relax/wiki/Header())
     * [param()](https://github.com/ColdBox/coldbox-relax/wiki/param())
-  * [Screenshots](https://github.com/ColdBox/coldbox-relax/wiki/Screenshots)
+* [Screenshots](https://github.com/ColdBox/coldbox-relax/wiki/Screenshots)
