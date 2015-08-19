@@ -3,7 +3,6 @@
 * [Videos](https://github.com/ColdBox/coldbox-relax/wiki/Videos)
 * [How To Start?](https://github.com/ColdBox/coldbox-relax/wiki/How-to-Start?)
     * [Relax Module Configuration](https://github.com/ColdBox/coldbox-relax/wiki/Relax-Module-Configuration)
-    * [Relax Module Settings](https://github.com/ColdBox/coldbox-relax/wiki/Relax-Module-Settings)
     * [RelaxLogs Settings](https://github.com/ColdBox/coldbox-relax/wiki/RelaxLogs-Settings)
 * [Relax DSL](https://github.com/ColdBox/coldbox-relax/wiki/Relax-DSL)
     * [relax configuration](https://github.com/ColdBox/coldbox-relax/wiki/relax-configuration)
