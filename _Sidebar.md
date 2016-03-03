@@ -17,7 +17,7 @@
     * [schema()](https://github.com/ColdBox/coldbox-relax/wiki/schema())
     * [globalHeader()](https://github.com/ColdBox/coldbox-relax/wiki/globalHeader())
     * [resource()](https://github.com/ColdBox/coldbox-relax/wiki/resource())
-    * [setPlaceHolder()](https://github.com/ColdBox/coldbox-relax/wiki/setPlaceHolder())
+    * [setPlaceHolders()](https://github.com/ColdBox/coldbox-relax/wiki/setPlaceHolders())
     * [sample()](https://github.com/ColdBox/coldbox-relax/wiki/sample())
     * [setParams()](https://github.com/ColdBox/coldbox-relax/wiki/setParams())
     * [globalParam()](https://github.com/ColdBox/coldbox-relax/wiki/globalParam())
